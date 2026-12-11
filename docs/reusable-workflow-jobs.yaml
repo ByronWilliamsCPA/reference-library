@@ -9,7 +9,7 @@ reusable_workflows:
     org_workflow: ByronWilliamsCPA/.github/.github/workflows/python-security-analysis.yml
     caller: .github/workflows/security-analysis.yml
     # renovate: datasource=git-refs depName=https://github.com/ByronWilliamsCPA/.github currentValue=main
-    pin: 79bf84c73af866a34f968262f2631f938c659d77  # main  # pragma: allowlist secret
+    pin: ed8f9e5f729c9093656b2c618b070782b2bd6736  # main  # pragma: allowlist secret
     internal_jobs:
       - detect-changes
       - codeql
@@ -26,7 +26,7 @@ reusable_workflows:
     org_workflow: ByronWilliamsCPA/.github/.github/workflows/python-qlty-coverage.yml
     caller: .github/workflows/qlty.yml
     # renovate: datasource=git-refs depName=https://github.com/ByronWilliamsCPA/.github currentValue=main
-    pin: 79bf84c73af866a34f968262f2631f938c659d77  # main  # pragma: allowlist secret
+    pin: ed8f9e5f729c9093656b2c618b070782b2bd6736  # main  # pragma: allowlist secret
     internal_jobs:
       - check-configuration
       - upload-coverage
@@ -38,7 +38,7 @@ reusable_workflows:
     org_workflow: ByronWilliamsCPA/.github/.github/workflows/python-scorecard.yml
     caller: .github/workflows/scorecard.yml
     # renovate: datasource=git-refs depName=https://github.com/ByronWilliamsCPA/.github currentValue=main
-    pin: 79bf84c73af866a34f968262f2631f938c659d77  # main  # pragma: allowlist secret
+    pin: ed8f9e5f729c9093656b2c618b070782b2bd6736  # main  # pragma: allowlist secret
     internal_jobs:
       - scorecard
     notes: >
